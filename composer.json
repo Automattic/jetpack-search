@@ -11,8 +11,8 @@
 		"automattic/jetpack-status": "^7.1.2",
 		"automattic/jetpack-config": "^4.0.1",
 		"automattic/jetpack-my-jetpack": "^6.20.1-alpha",
-		"automattic/jetpack-sync": "^5.7.1",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.0"
+		"automattic/jetpack-sync": "^5.7.2-alpha",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.1-alpha"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
@@ -62,11 +62,6 @@
 		},
 		"version-constants": {
 			"::VERSION": "src/class-package.php"
-		}
-	},
-	"config": {
-		"allow-plugins": {
-			"roots/wordpress-core-installer": true
 		}
 	}
 }
