@@ -7,6 +7,7 @@
 		"php": ">=7.4",
 		"automattic/jetpack-connection": "^9.20.0",
 		"automattic/jetpack-assets": "^5.0.23",
+		"automattic/jetpack-blocks": "^4.0.2-alpha",
 		"automattic/jetpack-constants": "^4.0.1",
 		"automattic/jetpack-status": "^7.1.2",
 		"automattic/jetpack-config": "^4.0.1",
