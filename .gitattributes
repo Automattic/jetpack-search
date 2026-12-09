@@ -3,4 +3,5 @@
 
 # Package attributes file.
 /src/widgets/**/*.js                                     !production-exclude
+/src/customizer/**/*.js                                  !production-exclude
 
