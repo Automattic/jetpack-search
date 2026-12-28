@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.6.3-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Removed
+- Remove obsolete guards and fallbacks.
+
 ## [8.6.2] - 2026-12-28
 ### Changed
 - Internal updates.
@@ -2055,6 +2062,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated package dependencies.
 - Update PHPUnit configs to include just what needs coverage rather than include everything then try to exclude stuff that doesn't.
 
+[8.6.3-alpha]: https://github.com/Automattic/jetpack-search/compare/v8.6.2...v8.6.3-alpha
 [8.6.2]: https://github.com/Automattic/jetpack-search/compare/v8.6.1...v8.6.2
 [8.6.1]: https://github.com/Automattic/jetpack-search/compare/v8.6.0...v8.6.1
 [8.6.0]: https://github.com/Automattic/jetpack-search/compare/v8.5.1...v8.6.0
