@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Remove obsolete guards and fallbacks.
 
+### Fixed
+- Dashboard: Show apostrophes and ampersands in the site title correctly.
+
 ## [8.6.2] - 2026-12-28
 ### Changed
 - Internal updates.
