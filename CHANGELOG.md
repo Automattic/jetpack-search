@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Dashboard: Show apostrophes and ampersands in the site title correctly.
+- Prevent PHP errors by limiting direct access to files.
 
 ## [8.6.2] - 2026-12-28
 ### Changed
